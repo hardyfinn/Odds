@@ -9,14 +9,13 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/Odds",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "MinimalNation",
       "name": "Minimal Nation",
-      "description": "One big knob, one input, one output. The signal passes straight through and the knob does nothing. It just looks good.",
+      "description": "[Controller] One big knob, one input, one output. The signal passes straight through and the knob does nothing. It just looks good.",
       "tags": [
         "Utility",
         "Visual"
